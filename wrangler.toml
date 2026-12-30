@@ -1,0 +1,7 @@
+name = "insta-yukla-bot"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+[[kv_namespaces]]
+binding = "CACHE"
+id = "640ccf41ace44bacb69ad365588ee5f9"
